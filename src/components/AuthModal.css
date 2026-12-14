@@ -1,0 +1,22 @@
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.55);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 100; padding: 20px;
+}
+.modal { width: 100%; max-width: 400px; animation: modalIn 0.2s ease; }
+@keyframes modalIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.modal-header h2 { margin: 0; font-size: 20px; }
+.modal-form { display: flex; flex-direction: column; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--text-muted); }
+.field input {
+  padding: 10px 12px; border-radius: var(--radius-md);
+  border: 1px solid var(--border); background: var(--surface-2);
+  color: var(--text); font-size: 14px;
+}
+.field input:focus { border-color: var(--primary); outline: none; }
+.error-text { color: var(--danger); font-size: 14px; margin: 0; }
+.switch-text { margin-top: 16px; text-align: center; font-size: 14px; color: var(--text-muted); }

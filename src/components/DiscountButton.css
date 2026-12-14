@@ -1,0 +1,14 @@
+.discount-btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition), transform 0.1s;
+}
+.discount-btn:hover { background: var(--primary-hover); }
+.discount-btn:active { transform: scale(0.97); }
+.discount-btn.active { background: var(--success); }

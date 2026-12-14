@@ -1,0 +1,12 @@
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.badge--primary { background: var(--primary); color: #fff; }
+.badge--danger { background: var(--danger); color: #fff; }
+.badge--success { background: var(--success); color: #fff; }
+.badge--muted { background: var(--surface-2); color: var(--text-muted); }

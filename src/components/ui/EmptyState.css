@@ -1,0 +1,18 @@
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+.empty-state-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.empty-state h3 { margin: 0 0 8px; color: var(--text); font-size: 20px; }
+.empty-state p { margin: 0 0 16px; font-size: 14px; }
